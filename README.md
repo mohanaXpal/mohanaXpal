@@ -25,7 +25,7 @@ Currently exploring React, Flask, Git/GitHub, and other tools to become a better
  ---
 
 #  Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-7952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Skill Icons](https://skills.syvixor.com/api/icons?i=python,c,html,css,javascript,bootstrap,reactjs,tailwindcss,flask,sqlalchemy&perline=12&radius=40)
 <hr>
 
 #  GitHub Stats:
@@ -38,7 +38,7 @@ Currently exploring React, Flask, Git/GitHub, and other tools to become a better
 
 # Activity Graph: <img align="right" src="https://github.com/mohanaXpal/mohanaXpal/blob/main/200.webp" height="60px" width="70px"/>
 
-[![mohanaXpal's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mohanaXpal&theme=github-dark&point=3441ef&area_color=3272d2&grid=false&days=30&height=370&hide_title=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![mohanaXpal's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mohanaXpal&theme=github-dark&point=3441ef&hide_border=true&area_color=3272d2&grid=true&days=30&height=370&hide_title=true&area=true&bg_color=0d1117)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 
 
