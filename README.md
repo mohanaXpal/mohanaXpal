@@ -37,9 +37,10 @@ Currently exploring React, Flask, Git/GitHub, and other tools to become a better
 <hr>
 
 # Activity Graph: <img align="right" src="https://github.com/mohanaXpal/mohanaXpal/blob/main/200.webp" height="60px" width="70px"/>
-<a href="https://github.com/mohanaXpal">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohanaXpal&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="100%">
-</a>
+
+[![mohanaXpal's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mohanaXpal&theme=github-dark&point=3441ef&area_color=3272d2&grid=false&days=30&height=370&hide_title=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
